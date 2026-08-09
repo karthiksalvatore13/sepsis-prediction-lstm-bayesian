@@ -48,14 +48,3 @@ The Bayesian-optimised model achieved the most balanced and clinically reliable 
 | 12-hour | 0.88 | 0.88 | 0.77 |
 
 The 3-hour prediction model achieved the strongest overall performance, showing strong potential for real-time ICU early-warning systems.
-
-## Team
-
-- S. Yasaswini
-- V. Vamsi Karthik
-- M. Pavani
-- P. Koushik
-
-**Guide:** Dr. G. Padma, Associate Professor, Dept. of ECE, GVPCE (A)
-
-B.Tech Final Year Project, Electronics and Communication Engineering, Gayatri Vidya Parishad College of Engineering (Autonomous), Visakhapatnam — 2025–2026
